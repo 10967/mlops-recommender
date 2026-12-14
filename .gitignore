@@ -1,0 +1,41 @@
+
+# Dataset géré par DVC
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+data/features/*
+!data/features/.gitkeep
+
+# Métadonnées DVC
+!*.dvc
+!data/**/.dvc
+!data/**/.gitignore
+.dvc/tmp/
+
+# Modèles
+models/*.pkl
+models/*.onnx
+
+# MLflow
+mlruns/
+
+# Environnements
+venv/
+.venv/
+.env
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Système
+.DS_Store
+Thumbs.db
